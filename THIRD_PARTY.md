@@ -1,7 +1,7 @@
-# Código y recursos de terceros
+# Third-party code and resources
 
 ## desk-widgets
-La forma de fijar los widgets al escritorio (`src-tauri/src/desktop.rs`, función `settle`) se basa en
+The way Nacar pins its widgets to the desktop is based on
 https://github.com/sevensixteeeen/desk-widgets
 
 MIT License
@@ -26,13 +26,13 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Otros
-- Iconos: Lucide, licencia ISC — https://lucide.dev
-- Tipografía: Figtree, SIL Open Font License 1.1 — https://github.com/erikdkennedy/figtree
-- Tauri, licencias MIT o Apache-2.0 — https://tauri.app
-- React, licencia MIT — https://react.dev
+## Others
+- Icons: Lucide, ISC License — https://lucide.dev
+- Typeface: Figtree, SIL Open Font License 1.1 — https://github.com/erikdkennedy/figtree
+- Tauri, MIT or Apache-2.0 License — https://tauri.app
+- React, MIT License — https://react.dev
 
-- Clima: MET Norway, CC BY 4.0 — https://www.met.no
-- Ciudades: GeoNames, CC BY 4.0 — https://www.geonames.org (nombres y zonas horarias adaptados)
-- Precios de criptomonedas: CoinGecko — https://www.coingecko.com
-- feed-rs, rrule, reqwest, keyring: licencias MIT o Apache-2.0
+- Weather: MET Norway, CC BY 4.0 — https://www.met.no
+- Cities: GeoNames, CC BY 4.0 — https://www.geonames.org (names and time zones adapted)
+- Crypto prices: CoinGecko — https://www.coingecko.com
+- feed-rs, rrule, reqwest, keyring: MIT or Apache-2.0 License

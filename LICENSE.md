@@ -1,52 +1,6 @@
-# Licencia de uso personal de Nacar
-
-Versión 1.1, 29 de diciembre de 2026
-Copyright © 2026 Starbots (https://starbots.dev). Todos los derechos reservados.
-
-Nacar es gratis para uso personal, pero **no es software de código abierto**. Su código es privado.
-
-## Qué puedes hacer
-
-- Instalar y usar Nacar gratis en tus propios equipos, para uso personal.
-- Compartir el enlace al repositorio oficial.
-
-Uso personal es organizar tu propio día en tu propio equipo, también si apuntas tareas de tus estudios o de tu trabajo.
-
-## Qué no puedes hacer sin permiso por escrito
-
-- Vender, alquilar o cobrar por Nacar, ni incluirlo en un producto o servicio.
-- Usarlo en nombre de una empresa u organización, o instalarlo en sus equipos para su plantilla o su clientela.
-- Distribuir copias, con o sin cambios, ni publicar versiones modificadas.
-- Reutilizar su código, su diseño, sus textos o sus iconos, enteros o en parte, en otro proyecto. Esto incluye traducirlos o rehacerlos con herramientas automáticas.
-- Usar el nombre o el logotipo de Nacar o de Starbots para otra cosa.
-- Quitar esta licencia o los avisos de autoría.
-
-## Lo que esta licencia no cambia
-
-- **Tus datos son tuyos.** Starbots no obtiene ningún derecho sobre lo que guardas en Nacar.
-- **Los componentes de terceros** conservan su propia licencia. Están en `THIRD_PARTY.md`.
-- **GitHub** permite, por sus propias condiciones, ver y bifurcar los repositorios públicos dentro de GitHub. Eso no da ningún otro permiso.
-- **Los derechos que la ley te reconoce** y que un contrato no puede quitarte siguen intactos.
-
-## Si se incumple
-
-El permiso termina si incumples esta licencia. Si lo corriges en los 30 días siguientes al primer aviso, lo recuperas.
-
-## Sin garantía
-
-Nacar se ofrece tal cual, sin garantías. Hasta donde la ley lo permita, Starbots no responde de los daños derivados de su uso.
-
-## Permisos
-
-Para cualquier otro uso, escribe a través de https://starbots.dev.
-
-Si hay diferencias entre los dos idiomas, vale el texto en español.
-
----
-
 # Nacar Personal Use License
 
-Version 1.1, December 29, 2026
+Version 1.2, December 29, 2026
 Copyright © 2026 Starbots (https://starbots.dev). All rights reserved.
 
 Nacar is free for personal use, but **it is not open source software**. Its code is private.
@@ -85,5 +39,3 @@ Nacar is provided as is, without warranties. As far as the law allows, Starbots 
 ## Permissions
 
 For any other use, get in touch through https://starbots.dev.
-
-If the two languages differ, the Spanish text prevails.

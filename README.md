@@ -67,7 +67,7 @@ Coming next: plugins that connect to your accounts, and dashboards.
 Start from one of seven themes and change anything: icons, buttons, folders, or a single project. Use the palette, type a color code, or pick a color straight from your screen. You can also set how clear and blurred the glass is, how round the corners are, and how much it moves.
 
 <p align="center">
-  <img alt="The Style settings, with the seven themes, the color picker and a live preview" src="docs/style.webp" width="82%">
+  <img alt="The Style settings, with the seven themes, the color picker and a live preview" src="docs/settings.webp" width="82%">
 </p>
 
 ## Install
