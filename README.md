@@ -156,7 +156,7 @@ New widgets, updates and what we're building next:
 
 <p align="center">
   <a href="https://starbots.dev"><img src="https://img.shields.io/badge/Website-starbots.dev-7016EF?style=for-the-badge&labelColor=050307" alt="Website: starbots.dev"></a>
-  <a href="https://discord.com/invite/PekabyrTN"><img src="https://img.shields.io/badge/Discord-join-A252FA?style=for-the-badge&labelColor=050307&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.gg/rR5UrZsM6"><img src="https://img.shields.io/badge/Discord-join_the_community-A252FA?style=for-the-badge&labelColor=050307&logo=discord&logoColor=white" alt="Join the Starbots community on Discord"></a>
   <a href="https://www.linkedin.com/company/starbotss/"><img src="https://img.shields.io/badge/LinkedIn-Starbots-7016EF?style=for-the-badge&labelColor=050307" alt="LinkedIn: Starbots"></a>
   <a href="https://x.com/starbotsdev"><img src="https://img.shields.io/badge/X-%40starbotsdev-A252FA?style=for-the-badge&labelColor=050307&logo=x&logoColor=white" alt="X: @starbotsdev"></a>
 </p>
