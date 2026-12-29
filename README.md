@@ -1,34 +1,173 @@
-# Nacar
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.webp">
+    <img alt="Nacar: liquid glass widgets on a Windows desktop, shown with sample data" src="docs/hero-light.webp" width="100%">
+  </picture>
+</p>
 
-Widgets de vidrio líquido para el escritorio de Windows. Los instalas, eliges tus colores y ya están listos.
+<p align="center">
+  <a href="https://github.com/Lu1Startbots/nacar-descargas/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-D92D6F?style=for-the-badge" alt="Download for Windows" height="44"></a>
+</p>
 
-![Escritorio con los widgets de Nacar y datos de ejemplo](docs/escritorio.png)
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10_%C2%B7_11-7016EF?style=for-the-badge&labelColor=050307" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/price-free-A252FA?style=for-the-badge&labelColor=050307" alt="Free">
+  <img src="https://img.shields.io/badge/status-beta-7016EF?style=for-the-badge&labelColor=050307" alt="Beta">
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-personal_use_only-A252FA?style=for-the-badge&labelColor=050307" alt="License: personal use only"></a>
+  <a href="https://www.instagram.com/starbots.dev/"><img src="https://img.shields.io/badge/Instagram-%40starbots.dev-7016EF?style=for-the-badge&labelColor=050307&logo=instagram&logoColor=white" alt="Instagram: @starbots.dev"></a>
+</p>
 
-## Descargar
+<h3 align="center">Your day, your money and your projects, right on your wallpaper.</h3>
 
-**[Descargar Nacar para Windows](https://github.com/Lu1Startbots/nacar-descargas/releases/latest)** (Windows 10 u 11 de 64 bits)
+Nacar is a free app that puts a set of finished widgets on your Windows desktop. Install it, pick a theme, drag each widget where you want it, and start using it. There is nothing to design and no account to create.
 
-1. Descarga el archivo `.exe` y ábrelo. Si Windows avisa, pulsa **Más información** y **Ejecutar de todas formas**: es una beta y aún no está firmada para Windows.
-2. Elige un tema y arrastra los widgets a donde quieras.
+The widgets are made of glass that shows your own wallpaper through it and moves like liquid. They belong to the desktop, next to your folders, and are designed to stay behind the windows you're working in.
 
-Se instala una sola vez. Después, Nacar se actualiza sola cuando no estás usando el equipo y conserva tus datos.
+<p align="center">
+  <b><a href="#the-widgets">Widgets</a></b> ·
+  <b><a href="#plugins">Plugins</a></b> ·
+  <b><a href="#make-it-yours">Make it yours</a></b> ·
+  <b><a href="#install">Install</a></b> ·
+  <b><a href="#privacy">Privacy</a></b> ·
+  <b><a href="#faq">FAQ</a></b> ·
+  <b><a href="#follow-starbots">Follow us</a></b>
+</p>
 
-## Qué trae
+## The widgets
 
-- **Seis widgets:** Mi día, Mis tareas, Mis gastos, Microtareas, Proyectos y Accesos.
-- **Plugins sin cuenta:** clima, criptomonedas, noticias, estado de servicios y calendarios por enlace (Google, Outlook, Teams o iCloud).
-- **Tus colores:** siete temas, y cualquier color para cada icono, botón, carpeta o proyecto.
-- **Convive con tus carpetas:** los iconos del escritorio se apartan de los widgets y vuelven a su sitio.
-- **En español y en inglés.**
+| Widget | What it does |
+|---|---|
+| **My day** | Your agenda on a timeline, with the hours of work you have ahead |
+| **My tasks** | Tasks by day or week, today's progress, and reminders |
+| **My spending** | Income and spending for the month, by category |
+| **Quick notes** | Small things you don't want to forget. Paste a link and it becomes a button |
+| **Projects** | Progress and due dates. Drag the drop of liquid to fill it up |
+| **Shortcuts** | Your folders, apps and sites, each with its own icon and color |
 
-## Privacidad
+**It gets along with your folders.** When you place a widget over your desktop icons, they step aside, like on a phone. Move the widget away and they go back to where they were.
 
-Tus tareas, gastos y notas se guardan solo en tu equipo. Nacar no tiene cuentas, anuncios ni estadísticas de uso. Se conecta a GitHub para buscar actualizaciones y, si añades un plugin, al servicio que muestra.
+## Plugins
 
-## Licencia
+Plugins are extra widgets that update themselves. None of these need an account:
 
-**Gratis, solo para uso personal.** No se puede vender, redistribuir ni reutilizar en otros proyectos. Lee la [licencia completa](LICENSE.md) y los [componentes de terceros](THIRD_PARTY.md).
+| Plugin | What you see | Source |
+|---|---|---|
+| **Weather** | Now, the next hours and five days | MET Norway |
+| **Crypto** | Price, daily change and weekly chart | CoinGecko |
+| **News** | Headlines from the sites you choose | Any RSS feed |
+| **Service status** | Whether Claude, AWS, GitHub and others are up | Their public status pages |
+| **Calendars** | Your events inside My day, read only | Google, Outlook, Teams or iCloud, by iCal link |
 
----
+Coming next: plugins that connect to your accounts, and dashboards.
 
-*Nacar is free for personal use only. It's a set of liquid glass widgets for the Windows desktop, in Spanish and English. [Download the installer](https://github.com/Lu1Startbots/nacar-descargas/releases/latest). See the [license](LICENSE.md).*
+## Make it yours
+
+<img alt="The same desktop in the seven Nacar themes: Cherry, Lavender, Lagoon, Sage, Peach, Midnight and Graphite" src="docs/themes.webp" width="100%">
+
+Start from one of seven themes and change anything: icons, buttons, folders, or a single project. Use the palette, type a color code, or pick a color straight from your screen. You can also set how clear and blurred the glass is, how round the corners are, and how much it moves.
+
+<p align="center">
+  <img alt="The Style settings, with the seven themes, the color picker and a live preview" src="docs/style.webp" width="82%">
+</p>
+
+## Install
+
+1. Open the **[latest release](https://github.com/Lu1Startbots/nacar-descargas/releases/latest)** and download the file that ends in `.exe`.
+2. Open it. If Windows shows a blue warning, click **More info**, then **Run anyway**. [Why does this happen?](#faq)
+3. Pick a theme and drag the widgets into place.
+
+You install Nacar once. After that it looks for new versions, installs them while you're away from the computer, and keeps your data.
+
+**You need:** Windows 10 or 11, 64-bit.
+
+## Privacy
+
+- **Your tasks, spending and notes stay on your computer.** There are no accounts, ads or usage tracking.
+- **Nacar goes online for two things:** to check GitHub for updates, and to load the plugins you add.
+- **Calendar links are kept in Windows Credential Manager**, because anyone who has the link can read that calendar.
+
+## FAQ
+
+<details>
+<summary><b>Why does Windows show a warning when I install it?</b></summary>
+
+<br>
+
+Nacar is in beta and doesn't have a Windows signing certificate yet, so SmartScreen doesn't recognize the publisher. Only download it from this page.
+
+</details>
+
+<details>
+<summary><b>Is it really free?</b></summary>
+
+<br>
+
+Yes, for personal use.
+
+</details>
+
+<details>
+<summary><b>Will it use a lot of battery?</b></summary>
+
+<br>
+
+You choose how much the glass moves: still, on hover, or always. "Always" uses the most battery.
+
+</details>
+
+<details>
+<summary><b>Which languages does it speak?</b></summary>
+
+<br>
+
+English and Spanish. Change it in Settings › General.
+
+</details>
+
+<details>
+<summary><b>How do I uninstall it?</b></summary>
+
+<br>
+
+Go to Windows Settings › Apps › Installed apps, find Nacar and click Uninstall.
+
+</details>
+
+<details>
+<summary><b>Where is the source code?</b></summary>
+
+<br>
+
+It isn't here. This repository is the download page: the installer, the license and this guide.
+
+</details>
+
+## License
+
+**Free for personal use only.** You may not sell Nacar, redistribute it, or reuse any part of it in other projects. Read the [full license](LICENSE.md) and the [third-party notices](THIRD_PARTY.md).
+
+## Follow Starbots
+
+New widgets, updates and what we're building next:
+
+<p align="center">
+  <a href="https://www.instagram.com/starbots.dev/"><img src="https://img.shields.io/badge/Instagram-%40starbots.dev-D92D6F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @starbots.dev" height="40"></a>
+</p>
+
+<p align="center">
+  <a href="https://starbots.dev"><img src="https://img.shields.io/badge/Website-starbots.dev-7016EF?style=for-the-badge&labelColor=050307" alt="Website: starbots.dev"></a>
+  <a href="https://discord.com/invite/PekabyrTN"><img src="https://img.shields.io/badge/Discord-join-A252FA?style=for-the-badge&labelColor=050307&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.linkedin.com/company/starbotss/"><img src="https://img.shields.io/badge/LinkedIn-Starbots-7016EF?style=for-the-badge&labelColor=050307" alt="LinkedIn: Starbots"></a>
+  <a href="https://x.com/starbotsdev"><img src="https://img.shields.io/badge/X-%40starbotsdev-A252FA?style=for-the-badge&labelColor=050307&logo=x&logoColor=white" alt="X: @starbotsdev"></a>
+</p>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/starbots-lockup-purple-white-160.png">
+    <img alt="Starbots" src="docs/starbots-lockup-purple-black-160.png" height="40">
+  </picture>
+  <br>
+  <sub>Made by <b>Starbots</b> · <a href="https://starbots.dev">starbots.dev</a></sub>
+</p>
