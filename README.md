@@ -6,9 +6,9 @@ Widgets de vidrio líquido para el escritorio de Windows. Los instalas, eliges t
 
 ## Descargar
 
-**[Descargar Nacar para Windows](https://github.com/Lu1Startbots/nacar-descargas/releases/latest/download/Nacar-instalador.exe)** (Windows 10 u 11 de 64 bits)
+**[Descargar Nacar para Windows](https://github.com/Lu1Startbots/nacar-descargas/releases/latest)** (Windows 10 u 11 de 64 bits)
 
-1. Abre el archivo. Si Windows avisa, pulsa **Más información** y **Ejecutar de todas formas**: es una beta y aún no está firmada para Windows.
+1. Descarga el archivo `.exe` y ábrelo. Si Windows avisa, pulsa **Más información** y **Ejecutar de todas formas**: es una beta y aún no está firmada para Windows.
 2. Elige un tema y arrastra los widgets a donde quieras.
 
 Se instala una sola vez. Después, Nacar se actualiza sola cuando no estás usando el equipo y conserva tus datos.
@@ -31,4 +31,4 @@ Tus tareas, gastos y notas se guardan solo en tu equipo. Nacar no tiene cuentas,
 
 ---
 
-*Nacar is free for personal use only. It's a set of liquid glass widgets for the Windows desktop, in Spanish and English. [Download the installer](https://github.com/Lu1Startbots/nacar-descargas/releases/latest/download/Nacar-instalador.exe). See the [license](LICENSE.md).*
+*Nacar is free for personal use only. It's a set of liquid glass widgets for the Windows desktop, in Spanish and English. [Download the installer](https://github.com/Lu1Startbots/nacar-descargas/releases/latest). See the [license](LICENSE.md).*
