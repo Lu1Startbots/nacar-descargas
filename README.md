@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lu1Startbots/nacar-descargas/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-D92D6F?style=for-the-badge" alt="Download for Windows" height="44"></a>
+  <a href="https://github.com/Lu1Startbots/nacar-widgets/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-D92D6F?style=for-the-badge" alt="Download for Windows" height="44"></a>
 </p>
 
 <p align="center">
@@ -41,8 +41,11 @@ The widgets are made of glass that shows your own wallpaper through it and moves
 | **My tasks** | Tasks by day or week, today's progress, and reminders |
 | **My spending** | Income and spending for the month, by category |
 | **Quick notes** | Small things you don't want to forget. Paste a link and it becomes a button |
+| **Notepad** | Longer notes on as many pages as you want. It saves as you type |
 | **Projects** | Progress and due dates. Drag the drop of liquid to fill it up |
 | **Shortcuts** | Your folders, apps and sites, each with its own icon and color |
+
+**Always there.** The first time you open Nacar, it asks whether your widgets should appear every time you turn on your computer. Say yes and they're simply part of your desktop.
 
 **It gets along with your folders.** When you place a widget over your desktop icons, they step aside, like on a phone. Move the widget away and they go back to where they were.
 
@@ -72,9 +75,11 @@ Start from one of seven themes and change anything: icons, buttons, folders, or 
 
 ## Install
 
-1. Open the **[latest release](https://github.com/Lu1Startbots/nacar-descargas/releases/latest)** and download the file that ends in `.exe`.
+1. Open the **[latest release](https://github.com/Lu1Startbots/nacar-widgets/releases/latest)** and download the file that ends in `.exe`.
 2. Open it. If Windows shows a blue warning, click **More info**, then **Run anyway**. [Why does this happen?](#faq)
-3. Pick a theme and drag the widgets into place.
+3. Choose whether your widgets start with Windows, pick a theme, and drag them into place.
+
+To change anything later, right-click any widget.
 
 You install Nacar once. After that it looks for new versions, installs them while you're away from the computer, and keeps your data.
 
@@ -103,6 +108,15 @@ Nacar is in beta and doesn't have a Windows signing certificate yet, so SmartScr
 <br>
 
 Yes, for personal use.
+
+</details>
+
+<details>
+<summary><b>How do I hide or close the widgets?</b></summary>
+
+<br>
+
+To hide one, right-click it and choose **Hide this widget**. To close all of them, right-click any widget, choose **Customize**, and go to **General › Close Nacar**. Nothing you wrote is deleted.
 
 </details>
 
